@@ -1,9 +1,3 @@
-Here is the complete content for your `README.md` file, packaged cleanly inside a single code block so you can easily copy and paste it straight into your code editor (like VS Code or Notepad).
-
-
-
-```markdown
-
 \# Reddit Web Scraping Data Pipeline
 
 
@@ -38,9 +32,10 @@ A high-performance Python-based ETL (Extract, Transform, Load) data pipeline des
 
 1\. \*\*Clone the repository:\*\*
 
-&#x20;  ```bash
+&#x20;  
 
-&#x20;  git clone \[https://github.com/YOUR\_GITHUB\_USERNAME/reddit-scraper-pipeline.git](https://github.com/YOUR\_GITHUB\_USERNAME/reddit-scraper-pipeline.git)
+&#x20;  git clone https://github.com/SSR-18/reddit-scraper-pipeline.git
+
 
 &#x20;  cd reddit-scraper-pipeline
 
@@ -52,7 +47,7 @@ A high-performance Python-based ETL (Extract, Transform, Load) data pipeline des
 
 2\. \*\*Install dependencies:\*\*
 
-```bash
+
 
 pip install -r requirements.txt
 
@@ -66,7 +61,7 @@ pip install -r requirements.txt
 
 3\. \*\*Execution:\*\*
 
-```bash
+
 
 python scraper.py
 
